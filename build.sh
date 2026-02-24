@@ -1,20 +1,20 @@
 #!/bin/bash
 
-# 创建构建目录
+# Create build directory
 mkdir -p build
 cd build
 
-# 编译项目
+# Build project
 cmake ..
 make
 
-# 返回到上级目录
+# Return to parent directory
 cd ..
 
-echo "编译完成，生成了以下可执行文件："
-echo "- build/shm_client - 客户端"
-echo "- build/shm_server - 服务端"
+echo "Build completed. Generated executable files:"
+echo "- build/shm_client - Client"
+echo "- build/shm_server - Server"
 echo ""
-echo "使用方法："
-echo "1. 先启动客户端：./build/shm_client"
-echo "2. 然后启动服务端：./build/shm_server"
+echo "Usage:"
+echo "1. First start the client: ./build/shm_client"
+echo "2. Then start the server: ./build/shm_server"
